@@ -115,6 +115,7 @@ alias createzellij='zellij attach --create' # attach or create zellij session
 alias reloadsketch='sketchybar --reload' # sketchybar reload
 alias aeroinstall='brew install --cask nikitabobko/tap/aerospace' # install Aerospace
 alias aerouninstall='brew uninstall --cask nikitabobko/tap/aerospace' # uninstall Aerospace
+alias qemureload='pkill -f qemu-system-aarch64' # kills Qemu since it might hang
 
 # ===============================================
 # SYSTEM & UTILITIES

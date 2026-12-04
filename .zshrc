@@ -174,3 +174,7 @@ fi
 unset __conda_setup
 # <<< conda initialize <<<
 
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/optimusprime/.local/bin:$PATH"
